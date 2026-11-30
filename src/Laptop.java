@@ -27,7 +27,7 @@ public class Laptop extends Equipment {
     if (ram > 0) {
       this.ram = ram;
     } else {
-      throw new IllegalArgumentExpection("RAM must be greater than 0!");
+      throw new IllegalArgumentException("RAM must be greater than 0!");
     }
   }
 
@@ -35,7 +35,7 @@ public class Laptop extends Equipment {
     if (storageCapacity > 0) {
       this.storageCapacity = storageCapacity;
     } else {
-        throw new IllegalArgumentExpection("Storage capacity must be greater than 0!");
+        throw new IllegalArgumentException("Storage capacity must be greater than 0!");
     }
   }
 
